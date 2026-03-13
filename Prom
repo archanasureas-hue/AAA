@@ -1,0 +1,13 @@
+cd C:\Users\Admin\Documents\Hacathan\ai-request-system\app.py
+C:\Users\Admin\Documents\Hacathan\ai-request-system\app.py>streamlit run app.py
+
+http://localhost:8501/
+
+Act as a senior Python developer and AI engineer. Create a complete working prototype called: AI Workplace Access & Resource Request Management System
+
+ The goal is to generate a single Python Streamlit application that demonstrates an AI-powered request management system in under 10 minutes. U
+se the following constraints: TECHNOLOGY Python Streamlit (for UI) SQLite (for database) Optional AI integration using OpenAI or Claude The entire system should run using one Python file (app.py). 
+
+APPLICATION FEATURES REQUEST CREATION Create a form where users can submit a request. Fields: Request Type (dropdown) Short Description Detailed Justification Priority (Low / Medium / High) Requested Date System should automatically: Generate unique Request ID Set initial status = Submitted Save request in SQLite database. REQUEST DASHBOARD Create a dashboard table showing: Request ID Request Type Description Priority Status Created Date Add filters: Status Priority Request Type REQUEST WORKFLOW Allow status updates: Submitted → Under Review → Approved → Rejected → Fulfilled → Closed Add buttons to update request status. AI FEATURES Add simple AI capabilities: AI Request Summary Use LLM to summarize the justification text. AI Priority Suggestion Based on justification, suggest priority. AI Chat Assistant Allow users to ask questions such as: "What is the status of my request?" "Show all high priority requests" EXPORT FEATURE Allow exporting requests to: CSV Excel USER INTERFACE Streamlit sidebar menu: Create Request View Requests AI Assistant Reports DATABASE Use SQLite database with a table: requests Columns: id request_type description justification priority status created_date OUTPUT Generate: Complete app.py file Database initialization code Instructions to run the app. 
+
+The final application should run using: streamlit run app.py Ensure the code is clean, commented, and easy to understand.
